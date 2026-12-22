@@ -43,3 +43,9 @@ make init   # create cluster, build image, deploy chart (≈90 s)
 ```
 
 For full instructions, diagrams and cost/scaling notes please follow the links in the table above.
+
+---
+
+## License
+
+This project is licensed under MITNC-1.0 (MIT + NO CLAUDE). See [LICENSE](LICENSE).
